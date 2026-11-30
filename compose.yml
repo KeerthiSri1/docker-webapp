@@ -1,14 +1,14 @@
 ---
 services:
   devopsdb:
-    image: saikiran0302/myrepo:dbimage
+    image: akulaleena/myapp:dbimage
     ports:
       - "3306:3306"
     deploy:
       replicas: 2
 
   application:
-    image: saikiran0302/myrepo:appimage
+    image: akulaleena/myapp:appimage
     ports:
       - "1234:8080"
     deploy:
